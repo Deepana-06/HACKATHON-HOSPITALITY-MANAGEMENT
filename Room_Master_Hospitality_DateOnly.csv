@@ -1,0 +1,5 @@
+RoomID,RoomType,FloorNumber,BedType,BaseRate,RoomStatus,MaxOccupancy,Amenities,LastCleanedDate
+101,Deluxe,1,Queen,3500,Occupied,2,"WiFi, AC, TV",2024-05-05
+102,Suite,1,King,5000,Occupied,4,"WiFi, AC, TV, MiniBar",2024-05-07
+201,Standard,2,Double,2500,Occupied,2,"WiFi, TV",2024-05-05
+202,Standard,2,Double,2500,Available,2,"WiFi, TV",2026-04-14
